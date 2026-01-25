@@ -4,20 +4,22 @@ import { WorldProvider } from "koota/react";
 import { useControls } from "leva";
 import { Perf } from "r3f-perf";
 import { useMemo } from "react";
+import { initWorld } from "../core/world";
 import "./app.css";
 import { GameLoop } from "./gameloop";
 import { Simulation, SubScene } from "./simulation/simulation";
-import { ANT_COUNT, simulationConfig } from "./simulation/simulation_config";
+import { simulationConfig } from "./simulation/simulation_config";
 import { SimulationProvider } from "./simulation/simulation_provider";
-import { initWorld } from "./simulation/world_init";
+import { Startup } from "./startup";
 
 export function App() {
   const controlledConfig = useControls(simulationConfig);
-  const world = useMemo(() => initWorld({ antCount: ANT_COUNT }), []);
+  const world = useMemo(() => initWorld(), []);
 
   return (
     <WorldProvider world={world}>
       <SimulationProvider config={controlledConfig}>
+        <Startup />
         <Canvas
           id="main-canvas"
           orthographic
