@@ -5,6 +5,7 @@ import { useControls } from "leva";
 import { Perf } from "r3f-perf";
 import { useMemo } from "react";
 import "./app.css";
+import { GameLoop } from "./gameloop";
 import { Simulation, SubScene } from "./simulation/simulation";
 import { ANT_COUNT, simulationConfig } from "./simulation/simulation_config";
 import { SimulationProvider } from "./simulation/simulation_provider";
@@ -26,6 +27,7 @@ export function App() {
           <MapControls enableRotate={false} zoomToCursor />
           <Perf position="top-left" />
           <Simulation />
+          <GameLoop />
         </Canvas>
         <div
           style={{

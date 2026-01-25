@@ -1,10 +1,8 @@
 import { Canvas, extend, useFrame, useThree } from "@react-three/fiber";
-import { useTrait, useWorld } from "koota/react";
-import { useEffect, useMemo } from "react";
+import { useTrait } from "koota/react";
+import { useEffect } from "react";
 import { BoxLineGeometry as THREEBoxLineGeometry } from "three/examples/jsm/Addons.js";
-import { createMovementSystem } from "../../core/systems/movement";
-import { initializeEventListeners, pollInput } from "../../core/systems/poll-input";
-import { selection } from "../../core/systems/selection";
+import { initializeEventListeners } from "../../core/systems/poll-input";
 import { Position } from "../../core/traits/position";
 import { Ants } from "../ant/ant";
 import { useSimulation } from "./simulation_context";
@@ -13,22 +11,12 @@ const BoxLineGeometry = extend(THREEBoxLineGeometry);
 
 export function Simulation() {
   const { config } = useSimulation();
-  const world = useWorld();
-  const { gridSize } = config;
-  const { gl, camera } = useThree();
-
-  const movementSystem = useMemo(() => createMovementSystem(world, config), [config, world]);
+  const { gl } = useThree();
 
   // Setup selectionV2 system
   useEffect(() => {
     return initializeEventListeners(gl.domElement);
   }, [gl]);
-
-  useFrame((_, delta) => {
-    pollInput(world);
-    selection(world, camera);
-    movementSystem(delta);
-  });
 
   return (
     <>
@@ -37,7 +25,7 @@ export function Simulation() {
       <Ants />
 
       <lineSegments>
-        <BoxLineGeometry args={[gridSize.width, gridSize.height, 1, 1, 1]} />
+        <BoxLineGeometry args={[config.gridSize.width, config.gridSize.height, 1, 1, 1]} />
         <lineBasicMaterial color="red" />
       </lineSegments>
     </>
