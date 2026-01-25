@@ -1,13 +1,15 @@
 import { Instances } from "@react-three/drei";
-import { useFrame, useLoader, type Color } from "@react-three/fiber";
+import { useFrame, useLoader } from "@react-three/fiber";
 import { useWorld } from "koota/react";
-import { forwardRef, useMemo, useRef } from "react";
+import { useMemo, useRef } from "react";
 import * as THREE from "three/webgpu";
-import { Position, type PositionRecord } from "../../core/traits/position";
+import { Position } from "../../core/traits/position";
 import { Rotation } from "../../core/traits/rotation";
-import { Selectable, type SelectableRecord } from "../../core/traits/selectable";
-import { ANT_COUNT, ANT_MAX_Z } from "../simulation/simulation_config";
+import { Selectable } from "../../core/traits/selectable";
+import { ANT_COUNT } from "../simulation/simulation_config";
 import { useSimulation } from "../simulation/simulation_context";
+import { type SelectedAnt, updateSelectedAntRing } from "./ant_helpers";
+import { OutlinedRing } from "./outlined_ring";
 
 export function Ants() {
   const world = useWorld();
@@ -27,34 +29,26 @@ export function Ants() {
 
   const tempObject = useMemo(() => new THREE.Object3D(), []);
 
-  // Update all instances directly each frame (no React re-renders!)
   useFrame(() => {
     if (!instancesRef.current) return;
 
-    // Disable frustum culling
     instancesRef.current.frustumCulled = false;
 
-    let currentlySelected: SelectedAnt = null;
-
+    let selectedAnt: SelectedAnt = null;
     const entities = world.query(Position, Rotation, Selectable);
 
     entities.updateEach(([position, rotation, selectable], _, index) => {
       tempObject.position.set(position.x, position.y, position.z);
       tempObject.rotation.z = rotation.angle;
-
-      if (selectable.isSelected) {
-        currentlySelected = { selectable, position };
-      }
-
       tempObject.updateMatrix();
       instancesRef.current!.setMatrixAt(index, tempObject.matrix);
+
+      if (selectable.isSelected) {
+        selectedAnt = { selectable, position };
+      }
     });
 
-    // Update selected ant
-    updateSelectedAnt(currentlySelected, ringRef);
-    currentlySelected = null;
-
-    // Tell Three.js to update the instance matrices
+    updateSelectedAntRing(selectedAnt, ringRef);
     instancesRef.current.instanceMatrix.needsUpdate = true;
     instancesRef.current.count = ANT_COUNT;
   });
@@ -69,38 +63,3 @@ export function Ants() {
     </>
   );
 }
-
-type SelectedAnt = { selectable: SelectableRecord; position: PositionRecord } | null;
-
-function updateSelectedAnt(selectedAnt: SelectedAnt | null, ringRef: React.RefObject<THREE.Mesh | null>) {
-  if (!selectedAnt && ringRef.current) {
-    // Hide the ring if no ant is selected
-    ringRef.current.visible = false;
-    return;
-  }
-
-  if (selectedAnt?.selectable.isSelected && ringRef.current) {
-    ringRef.current.position.set(selectedAnt.position.x, selectedAnt.position.y, ANT_MAX_Z + 1);
-    ringRef.current.scale.set(1, 1, 1);
-
-    // Make the ring visible
-    ringRef.current.visible = true;
-  }
-}
-
-type OutlinedRingProps = {
-  innerRadius: number;
-  thickness?: number;
-  color?: Color;
-} & React.ComponentPropsWithoutRef<"mesh">;
-
-const OutlinedRing = forwardRef<THREE.Mesh, OutlinedRingProps>(
-  ({ thickness = 0.1, color = "#00ff00", innerRadius = 1 }, ref) => {
-    return (
-      <mesh ref={ref}>
-        <ringGeometry args={[innerRadius, innerRadius + thickness, 32]} />
-        <meshBasicMaterial color={color} side={THREE.FrontSide} transparent opacity={0.8} />
-      </mesh>
-    );
-  },
-);

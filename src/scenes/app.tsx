@@ -5,9 +5,10 @@ import { useControls } from "leva";
 import { Perf } from "r3f-perf";
 import { useMemo } from "react";
 import { initWorld } from "../core/world";
+import { AntDetailsPanel } from "./ant/ant_details_panel/ant_details_panel";
 import "./app.css";
 import { GameLoop } from "./gameloop";
-import { Simulation, SubScene } from "./simulation/simulation";
+import { Simulation } from "./simulation/simulation";
 import { simulationConfig } from "./simulation/simulation_config";
 import { useSimulation } from "./simulation/simulation_context";
 import { SimulationProvider } from "./simulation/simulation_provider";
@@ -30,25 +31,7 @@ function AppContent() {
         <Simulation />
         <GameLoop />
       </Canvas>
-      {selectedAnt && (
-        <div
-          className="sub-scene-panel"
-          style={{
-            position: "fixed",
-            bottom: 10,
-            right: 10,
-            boxShadow: "0 0 10px rgba(0,0,0,0.5)",
-            padding: "10px",
-            borderRadius: "5px",
-            backgroundColor: "white",
-          }}
-        >
-          <SubScene />
-          <div>
-            <h3>Sub Scene</h3>
-          </div>
-        </div>
-      )}
+      {selectedAnt && <AntDetailsPanel />}
     </>
   );
 }

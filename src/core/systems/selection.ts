@@ -19,8 +19,6 @@ export function selection(world: World, camera: THREE.Camera, setSelectedAnt?: (
 
   if (!input?.selectAnt) return;
 
-  console.log(input);
-
   world.set(Input, { ...input, selectAnt: false });
 
   let closestEntity: Entity | null = null;
@@ -45,35 +43,24 @@ export function selection(world: World, camera: THREE.Camera, setSelectedAnt?: (
     if (distance < selectable.radius && distance < closestDistance) {
       closestEntity = entity;
       closestDistance = distance;
-      console.log(`🎯 Potential entity found! ID: ${entity.id()}, Distance: ${distance.toFixed(3)}`);
     }
   }
 
-  // Only deselect if needed
+  // Deselect previous entity if needed
   if (currentlySelected && currentlySelected !== closestEntity) {
     const selectable = currentlySelected.get(Selectable);
-
     if (selectable) {
       currentlySelected.set(Selectable, { ...selectable, isSelected: false });
-      console.log("❌ Deselected entity:", currentlySelected.id());
     }
   }
 
-  // Select new entity
+  // Select new entity or clear selection
   if (closestEntity) {
     const selectable = closestEntity.get(Selectable);
-    const position = closestEntity.get(Position);
-
-    if (selectable && position) {
+    if (selectable) {
       closestEntity.set(Selectable, { ...selectable, isSelected: true });
       currentlySelected = closestEntity;
       setSelectedAnt?.(closestEntity);
-
-      console.log("✅ Entity selected!", {
-        entityId: closestEntity.id(),
-        position: { x: position.x.toFixed(1), y: position.y.toFixed(1), z: position.z.toFixed(1) },
-        distance: closestDistance.toFixed(3),
-      });
     }
   } else {
     currentlySelected = null;
