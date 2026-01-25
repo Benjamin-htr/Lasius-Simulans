@@ -1,5 +1,6 @@
 import { createWorld } from "koota";
 import { AntSettings, AntState } from "../../core/traits/ant";
+import { Input } from "../../core/traits/input";
 import { Position } from "../../core/traits/position";
 import { Rotation } from "../../core/traits/rotation";
 import { Selectable } from "../../core/traits/selectable";
@@ -11,7 +12,7 @@ type WorldInit = {
 };
 
 export function initWorld(config: WorldInit) {
-  const world = createWorld();
+  const world = createWorld(Input);
 
   // Spawn ants
   for (let i = 0; i < config.antCount; i++) {
@@ -34,7 +35,7 @@ export function initWorld(config: WorldInit) {
         randomSteerForce: { x: 0, y: 0 },
         forwardDir: { x: 1, y: 0 },
       }),
-      Selectable({ isSelected: false, radius: 2.0 })
+      Selectable({ isSelected: false, radius: 2.0 }),
     );
   }
 

@@ -1,4 +1,4 @@
-export const ANT_COUNT = 200;
+export const ANT_COUNT = 10000;
 export const ANT_MAX_Z = 50;
 
 export const simulationConfig = {
