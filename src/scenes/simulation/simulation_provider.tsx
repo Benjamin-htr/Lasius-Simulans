@@ -1,4 +1,5 @@
-import { type ReactNode } from "react";
+import type { Entity } from "koota";
+import { type ReactNode, useState } from "react";
 import { type simulationConfig } from "./simulation_config";
 import { SimulationContext } from "./simulation_context";
 
@@ -8,5 +9,9 @@ interface SimulationProviderProps {
 }
 
 export function SimulationProvider({ config, children }: SimulationProviderProps) {
-  return <SimulationContext.Provider value={{ config }}>{children}</SimulationContext.Provider>;
+  const [selectedAnt, setSelectedAnt] = useState<Entity | null>(null);
+
+  return (
+    <SimulationContext.Provider value={{ config, selectedAnt, setSelectedAnt }}>{children}</SimulationContext.Provider>
+  );
 }

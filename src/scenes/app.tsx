@@ -5,7 +5,7 @@ import { useControls } from "leva";
 import { Perf } from "r3f-perf";
 import { useMemo } from "react";
 import "./app.css";
-import { Simulation } from "./simulation/simulation";
+import { Simulation, SubScene } from "./simulation/simulation";
 import { ANT_COUNT, simulationConfig } from "./simulation/simulation_config";
 import { SimulationProvider } from "./simulation/simulation_provider";
 import { initWorld } from "./simulation/world_init";
@@ -18,6 +18,7 @@ export function App() {
     <WorldProvider world={world}>
       <SimulationProvider config={controlledConfig}>
         <Canvas
+          id="main-canvas"
           orthographic
           camera={{ zoom: 5, position: [0, 0, 10000], up: [0, 0, 1], near: 0.1, far: 10000 }}
           color="white"
@@ -26,6 +27,22 @@ export function App() {
           <Perf position="top-left" />
           <Simulation />
         </Canvas>
+        <div
+          style={{
+            position: "fixed",
+            bottom: 10,
+            right: 10,
+            boxShadow: "0 0 10px rgba(0,0,0,0.5)",
+            padding: "10px",
+            borderRadius: "5px",
+            backgroundColor: "rgba(19, 19, 19, 1)",
+          }}
+        >
+          <SubScene />
+          <div>
+            <h3>Sub Scene</h3>
+          </div>
+        </div>
       </SimulationProvider>
     </WorldProvider>
   );

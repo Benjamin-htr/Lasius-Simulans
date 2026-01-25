@@ -102,5 +102,5 @@ const OutlinedRing = forwardRef<THREE.Mesh, OutlinedRingProps>(
         <meshBasicMaterial color={color} side={THREE.FrontSide} transparent opacity={0.8} />
       </mesh>
     );
-  }
+  },
 );

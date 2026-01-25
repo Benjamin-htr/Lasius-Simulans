@@ -120,7 +120,7 @@ function steerTowards(
   desiredX: number,
   desiredY: number,
   settings: { acceleration: number; maxSpeed: number },
-  deltaTime: number
+  deltaTime: number,
 ) {
   // Calculate steering force
   const steeringForceX = desiredX - velocity.x;
