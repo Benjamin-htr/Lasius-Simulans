@@ -14,7 +14,7 @@ const entityPos = new THREE.Vector3();
 /**
  * System that handles click-based selection of entities
  */
-export function selection(world: World, camera: THREE.Camera) {
+export function selection(world: World, camera: THREE.Camera, setSelectedAnt?: (ant: Entity | null) => void) {
   const input = world.get(Input);
 
   if (!input?.selectAnt) return;
@@ -67,6 +67,7 @@ export function selection(world: World, camera: THREE.Camera) {
     if (selectable && position) {
       closestEntity.set(Selectable, { ...selectable, isSelected: true });
       currentlySelected = closestEntity;
+      setSelectedAnt?.(closestEntity);
 
       console.log("✅ Entity selected!", {
         entityId: closestEntity.id(),
@@ -76,5 +77,6 @@ export function selection(world: World, camera: THREE.Camera) {
     }
   } else {
     currentlySelected = null;
+    setSelectedAnt?.(null);
   }
 }

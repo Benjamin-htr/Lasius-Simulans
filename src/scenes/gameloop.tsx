@@ -8,13 +8,13 @@ import { useSimulation } from "./simulation/simulation_context";
 
 export function GameLoop() {
   const world = useWorld();
-  const { config } = useSimulation();
+  const { config, setSelectedAnt } = useSimulation();
 
   const movementSystem = useMemo(() => createMovementSystem(world, config), [config, world]);
 
   useFrame((state, delta) => {
     pollInput(world);
-    selection(world, state.camera);
+    selection(world, state.camera, setSelectedAnt);
     movementSystem(delta);
   });
 
