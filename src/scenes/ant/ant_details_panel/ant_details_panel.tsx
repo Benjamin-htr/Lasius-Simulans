@@ -1,6 +1,12 @@
+import { useTrait } from "koota/react";
+import { AntSettings } from "../../../core/traits/ant";
+import { useSimulation } from "../../simulation/simulation_context";
 import { AntDetailsScene } from "./ant_details_scene";
 
 export function AntDetailsPanel() {
+  const { selectedAnt } = useSimulation();
+  const antSettings = useTrait(selectedAnt, AntSettings);
+
   return (
     <div
       className="ant-details-panel"
@@ -15,6 +21,7 @@ export function AntDetailsPanel() {
       }}
     >
       <h3>Selected Ant</h3>
+      <p>Name: {antSettings?.name}</p>
       <AntDetailsScene />
     </div>
   );
