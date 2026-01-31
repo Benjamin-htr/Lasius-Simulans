@@ -1,5 +1,6 @@
 import { createActions } from "koota";
 import { ANT_MAX_Z } from "../scenes/simulation/simulation_config";
+import { nameManager } from "./name-manager";
 import { AntSettings, AntState } from "./traits/ant";
 import { Position } from "./traits/position";
 import { Rotation } from "./traits/rotation";
@@ -16,6 +17,7 @@ export const actions = createActions((world) => ({
         Velocity({ x: 5, y: 0 }),
         Rotation({ angle: 0 }),
         AntSettings({
+          name: nameManager.chooseName(),
           maxSpeed: 10,
           acceleration: 40.0,
           randomSteerStrength: 1.0,
@@ -37,5 +39,6 @@ export const actions = createActions((world) => ({
     for (const ant of ants) {
       ant.destroy();
     }
+    nameManager.reset();
   },
 }));

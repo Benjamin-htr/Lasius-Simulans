@@ -1,0 +1,952 @@
+[
+  {
+    "name": "Louise",
+    "priority": 1,
+    "unique": true
+  },
+  {
+    "name": "Pierre",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Jean",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Sophie",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Thomas",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Camille",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Nicolas",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Julie",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Alexandre",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Emma",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Maxime",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Léa",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Lucas",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Chloé",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Antoine",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Sarah",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Hugo",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Laura",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Julien",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Clara",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Mathieu",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Manon",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Romain",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Pauline",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Sébastien",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Marine",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Florian",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Anaïs",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Clément",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Lucie",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Benjamin",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Charlotte",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Quentin",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Mathilde",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Vincent",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Justine",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Raphaël",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Elise",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Adrien",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Céline",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Guillaume",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Nathalie",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Kévin",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Amélie",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "David",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Audrey",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Baptiste",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Caroline",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Olivier",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Emilie",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Fabien",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Stéphanie",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Laurent",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Isabelle",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Christophe",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Valérie",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Gaspard",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Zoé",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Thibault",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Alice",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Louis",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Inès",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Arthur",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Margot",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Ethan",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Rose",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Gabriel",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Jade",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Bibi",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Toto",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Riton",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Popol",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Dédé",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Gégé",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Jojo",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Mimile",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Lulu",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Nono",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Kiki",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Zaza",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Fifi",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Riri",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Momo",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Coco",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "BobLesBricoles",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Pompon",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Biscotte",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Patapouf",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Bouboule",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Gribouille",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Guimauve",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Chamallow",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Carambar",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Ficelle",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Crapouille",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Loukoum",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Praline",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Chipie",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Gaston",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Ginette",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Hubert",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Gertrude",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Marcel",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Bernadette",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Gontran",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Cunégonde",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Firmin",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Edmée",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Aristide",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Eulalie",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Casimir",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Hortense",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Barnabé",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Pipelette",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Glouton",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Zigoto",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Fripouille",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Bidule",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Trognon",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Chouquette",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Frimousse",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Plumeau",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Cacahuète",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Noisette",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Pistache",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Pruneau",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Cornichon",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Boudin",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Saucisse",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Merguez",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Andouille",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Cervelas",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Ravioli",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Gnocchi",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Poireau",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Navet",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Radis",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Panais",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Artichaut",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Croquette",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Nugget",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Moumoute",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Poulette",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Cocotte",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Titine",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Fiston",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Loulou",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Chouchou",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Doudou",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Minou",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Toutou",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Lapinou",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Ourson",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Poussin",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Canard",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Poulet",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Coq",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Poussin",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Canaille",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Coquin",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Polisson",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Chenapan",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Garnement",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Vaurien",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Espiègle",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Malicieux",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Farfadet",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Lutin",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Diablotin",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Arsène",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Nestor",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Hector",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Oscar",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Léon",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Jules",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Félix",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Alphonse",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Maurice",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Ernest",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Albert",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Raymond",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Fernand",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Gérard",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Robert",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Roger",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "René",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Henriette",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Yvette",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Suzanne",
+    "priority": 0,
+    "unique": false
+  },
+  {
+    "name": "Simone",
+    "priority": 0,
+    "unique": false
+  }
+]

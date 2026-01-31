@@ -2,6 +2,7 @@ import { trait } from "koota";
 
 // Ant settings/parameters
 export const AntSettings = trait({
+  name: "", // Name of the ant
   maxSpeed: 20.0, // Maximum speed
   acceleration: 40.0, // Acceleration rate
   randomSteerStrength: 1.0, // Strength of random steering
