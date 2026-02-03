@@ -17,7 +17,7 @@ export function AntDetailsPanel() {
         boxShadow: "0 0 10px rgba(0,0,0,0.5)",
         padding: "10px",
         borderRadius: "5px",
-        backgroundColor: "white",
+        backgroundColor: "var(--main-bg-color)",
       }}
     >
       <h3>Selected Ant</h3>
